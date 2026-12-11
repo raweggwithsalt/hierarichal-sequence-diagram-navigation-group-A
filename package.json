@@ -1,0 +1,13 @@
+{
+  "name": "dynamic-sequence-diagrams",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build:offline": "node scripts/build-offline.cjs",
+    "check:offline": "node scripts/build-offline.cjs --check"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}

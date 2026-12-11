@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.pytest_cache/
+
+# groupctl local cache
+.group/local/*
+!.group/local/.gitkeep
+
+# Web & OS
+node_modules/
+desktop.ini
+.DS_Store
